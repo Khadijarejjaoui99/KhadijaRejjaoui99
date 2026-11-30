@@ -135,16 +135,4 @@ I am a **Software Engineer** and **Medical AI Researcher** with a background in 
   <img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" height="26"/>
 </p>
 
-#### AI Coding Assistants and LLM Platforms
-<p align="left">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" height="26"/>
-  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" height="26"/>
-  <img src="https://img.shields.io/badge/Kimi-625DF5?style=for-the-badge" alt="Kimi" height="26"/>
-  <img src="https://img.shields.io/badge/Z.ai%20GLM-367BF5?style=for-the-badge" alt="Z.ai GLM" height="26"/>
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" height="26"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" height="26"/>
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" height="26"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" height="26"/>
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge" alt="DeepSeek" height="26"/>
-  <img src="https://img.shields.io/badge/Doubao-2878FF?style=for-the-badge" alt="Doubao" height="26"/>
-</p>
+
