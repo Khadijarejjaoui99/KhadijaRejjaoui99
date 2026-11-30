@@ -10,7 +10,7 @@
   </p>
 </div>
 
-<img align="right" width="36%" src="./khadija-medical-ai.png" alt="Illustration of Khadija working on medical AI"/>
+<img align="right" width="36%" src="./img.png" alt="Illustration of Khadija working on medical AI"/>
 
 ### ✨ About Me
 
