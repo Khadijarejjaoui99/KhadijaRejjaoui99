@@ -7,7 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=9B59B6&center=true&vCenter=true&width=760&lines=Exploring+Artificial+Intelligence+in+Healthcare;Biomedical+Signal+Processing+%26+ECG+Analysis;Deep+Learning+%26+Image+Processing;Software+Engineering+%26+Full-Stack+Development" alt="Typing introduction" />
 </p>
 
-<img align="right" alt="Illustration of Khadija working on medical AI research" width="400" src="assets/khadija-medical-ai.png" />
+<img align="right" alt="Illustration of Khadija working on medical AI research" width="400" src="khadija-medical-ai.png" />
 
 ## 👩‍💻 About Me
 
