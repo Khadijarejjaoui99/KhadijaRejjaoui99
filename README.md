@@ -15,7 +15,7 @@
 ### ✨ About Me
 
 
-I am a **Postgraduate Student in Computer Science and Technology at Nanjing University of Information Science and Technology (NUIST)**, a **Software Engineer**, and a **Medical AI Researcher**. My work combines software engineering, artificial intelligence, and healthcare-focused research.
+I am a **Postgraduate Student in Computer Science and Technology**, a **Software Engineer**, and a **Medical AI Researcher**. My work combines software engineering, artificial intelligence, and healthcare-focused research.
 
 - 🧠 My research focuses on **Medical AI and deep learning**, with applications in **biomedical signal processing, ECG-based sleep-apnea analysis, hypoxic burden assessment, and image processing**.
 - 💻 My software engineering experience includes web and mobile development, databases, system integration, testing, and IT support.
