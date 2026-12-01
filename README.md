@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="Khadija Rejjaoui — Software Engineer and Medical AI Researcher" width="100%"/>
+  <img src="./banner.svg" alt="Khadija Rejjaoui — Software Engineer and Medical AI Researcher" width="100%"/>
   <p>
     <a href="https://twitter.com/AlgorithmicLady" target="_blank" rel="noreferrer">
       <img src="https://img.shields.io/badge/Twitter-@AlgorithmicLady-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter profile"/>
